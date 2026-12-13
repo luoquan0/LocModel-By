@@ -1,0 +1,19 @@
+{
+  "verified": true,
+  "model": ".\\validation\\runtime\\stories260K.gguf",
+  "engine": ".\\validation\\runtime\\llama-b12774\\llama-server.exe",
+  "load_ms": 404,
+  "usage": {
+    "warning": "达到输出上限，已保留当前回答。可发送“继续”或在偏好设置中调大最大输出。",
+    "prompt_tokens": 46,
+    "completion_tokens": 24,
+    "cached_tokens": 0,
+    "elapsed_ms": 25,
+    "ttft_ms": 18,
+    "tokens_per_second": 3593.18856428683
+  },
+  "output": "\"Here?\" Asked Jack.\nThey ran arou",
+  "stream_completed": true,
+  "port_released_after_stop": true,
+  "note": "Tiny synthetic test model verifies execution, not answer quality or production-model performance."
+}

@@ -1,0 +1,99 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling locmodel v3.8.0 (.)
+    Finished `test` profile [optimized + debuginfo] target(s) in 25.66s
+     Running unittests src\lib.rs (target\debug\deps\locmodel-e577722a59e6799c.exe)
+
+running 69 tests
+test agent::tests::traversal_rejected ... ok
+test engine::tests::anthropic_and_responses_events_are_supported ... ok
+test engine::tests::acceleration_commands_match_service_lifecycles ... ok
+test engine::tests::endpoints_do_not_duplicate_v1_or_route ... ok
+test engine::tests::flags_preserve_spaces_and_map_real_engine_options ... ok
+test integrations::backend::tests::endpoint_and_extensions_reject_unsafe_paths ... ok
+test integrations::backend::tests::workflow_formats_are_validated ... ok
+test integrations::h3::tests::text_mode_ignores_old_references_and_passes_budgets ... ok
+test integrations::imports::tests::github_import_only_accepts_supported_public_sources ... ok
+test agent::tests::cancelled_command_does_not_start ... ok
+test integrations::backend::tests::mcp_handles_json_and_sse_notifications ... ok
+test agent::tests::new_task_does_not_reuse_steering_or_pending_approval ... ok
+test engine::tests::sse_handles_chunked_utf8_comments_and_crlf ... ok
+test engine::tests::protocol_requests_preserve_tool_roundtrip ... ok
+test engine::tests::reasoning_controls_match_provider_and_default_is_unset ... ok
+test engine::tests::streaming_tools_and_metrics_are_not_estimated ... ok
+test engine::tests::truncated_tool_arguments_are_never_executed ... ok
+test engine::tests::missing_token_usage_is_not_fabricated ... ok
+test agent::tests::edit_requires_unique_match ... ok
+test integrations::media_server::tests::range_boundaries ... ok
+test integrations::workflow::tests::fails_on_missing_schema_instead_of_guessing ... ok
+test integrations::workflow::tests::converts_simple_graph_and_preserves_links ... ok
+test knowledge::tests::chunks_preserve_unicode_and_tail ... ok
+test integrations::mcp_stdio::tests::desktop_config_preserves_argument_boundaries ... ok
+test integrations::imports::tests::zip_rejects_traversal_and_extracts_inert_skill ... ok
+test knowledge::tests::document_entities_tabs_and_numeric_slide_order ... ok
+test integrations::backend::tests::skills_import_and_removal_are_scoped ... ok
+test engine::tests::real_http_sse_round_trip_delivers_provider_usage ... ok
+test integrations::backend::tests::cancellation_reaches_a1111_interrupt_endpoint ... ok
+test integrations::backend::tests::cancellation_targets_the_submitted_comfy_job ... ok
+test knowledge::tests::pdf_text_layer_is_extracted ... ok
+test models::kv::tests::grouped_attention_accounts_for_stride_and_cache_quantization ... ok
+test models::tests::content_range_rejects_mismatched_or_impossible_bounds ... ok
+test knowledge::tests::search_respects_enabled_and_relevance ... ok
+test engine::tests::http_failures_and_truncated_streams_never_report_success ... ok
+test models::tests::windows_case_alias_cannot_start_a_second_writer ... ok
+test tasks::tests::bad_date_rejected ... ok
+test models::tests::active_download_conflicts_resolve_relative_paths ... ok
+test models::tests::zip_extraction_rejects_parent_paths_and_windows_prefixes ... ok
+test integrations::backend::tests::compatible_images_preserves_url_results_without_fetching_them ... ok
+test models::tests::zip_extraction_retains_nested_engine_files ... ok
+test models::tests::gguf_rejects_truncated_headers_and_impossible_counts ... ok
+test models::tests::identical_cudart_names_are_cached_separately_per_release ... ok
+test models::tests::state_recovers_from_interrupted_replacement ... ok
+test integrations::backend::tests::image_generation_sends_real_parameters_and_saves_output ... ok
+test models::tests::publication_never_overwrites_existing_files ... ok
+test models::tests::full_response_to_range_restarts_instead_of_appending ... ok
+test tasks::tests::one_shot_disables ... ok
+test tasks::tests::missed_intervals_execute_only_once ... ok
+test search::tests::decodes_duckduckgo_redirects ... ok
+test search::tests::result_links_are_safe_and_distinct ... ok
+test storage::tests::corrupt_config_is_not_silently_defaulted ... ok
+test integrations::backend::tests::mcp_initialize_preserves_session_and_discovers_tools ... ok
+test models::tests::sha256_verifies_contents_and_rejects_corruption ... ok
+test models::tests::scan_accepts_gguf_file_and_deduplicates_imports ... ok
+test models::tests::scan_separates_packs_and_pairs_only_unique_mtp ... ok
+test models::tests::resumable_download_sends_range_and_validator_then_appends ... ok
+test storage::tests::replacement_retains_previous_json ... ok
+test migration::tests::validates_and_rebases_without_changing_conversation_text ... ok
+test models::tests::scan_skips_windows_junctions ... ok
+test integrations::media_server::tests::shutdown_does_not_wait_for_incomplete_requests ... ok
+test agent::tests::recursive_tools_do_not_follow_directory_junctions ... ok
+test integrations::media_server::tests::serves_only_selected_media_and_honors_range_and_head ... ok
+test integrations::mcp_stdio::tests::stdio_initializes_calls_and_terminates_on_timeout ... ok
+test engine::tests::cancellation_drops_an_unresponsive_http_request_promptly ... ok
+test agent::tests::large_stdout_and_stderr_are_drained ... ok
+test agent::tests::output_from_open_pipe_is_preserved ... ok
+test models::tests::download_pause_interrupts_a_stalled_server ... ok
+test agent::tests::command_timeout_stops_a_waiting_process ... ok
+
+test result: ok. 69 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.69s
+
+     Running unittests src\main.rs (target\debug\deps\locmodel-3438dad2ac5f77af.exe)
+
+running 7 tests
+test context::tests::large_windows_keep_large_attachments ... ok
+test app_tests::multimodal_messages_keep_history_attachments ... ok
+test app_tests::new_preferences_use_loopback_and_no_external_service ... ok
+test app_tests::summary_retains_a_user_turn_as_the_first_full_message ... ok
+test context::tests::shares_remaining_space_and_preserves_unicode ... ok
+test ui::tests::native_theme_events_preserve_user_theme_and_control_style ... ok
+test app_tests::changing_chat_clears_unsent_draft_late_attachments_and_web_permission ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running unittests examples\verify_engine.rs (target\debug\examples\verify_engine-638c029fd13d633f.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

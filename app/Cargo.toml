@@ -1,0 +1,41 @@
+[package]
+name = "locmodel"
+version = "3.8.0"
+edition = "2021"
+description = "LocModel Studio - independent local AI desktop workbench"
+
+[dependencies]
+eframe = "=0.29.1"
+png = "=0.17.13"
+egui = "=0.29.1"
+egui_extras = { version = "=0.29.1", features = ["image"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls", "multipart", "stream"] }
+tokio = { version = "1", features = ["rt", "time", "sync", "macros"] }
+futures-util = "0.3"
+chrono = { version = "0.4", features = ["serde"] }
+rfd = "0.15"
+zip = { version = "=2.2.3", default-features = false, features = ["deflate"] }
+base64 = "0.22"
+sha2 = "0.10"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+sysinfo = "0.33"
+pdf-extract = "0.8"
+quick-xml = "0.37"
+calamine = "0.26"
+scraper = { version = "0.24", default-features = false }
+latex-rust = { version = "=1.0.5", default-features = false, features = ["png"] }
+
+[target.'cfg(windows)'.dependencies]
+tray-icon = "0.19"
+windows = { version = "0.58", features = ["Win32_UI_Shell", "Win32_System_Com", "Win32_Foundation"] }
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_System_Threading", "Win32_System_JobObjects", "Win32_Security"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+
+[profile.dev]
+opt-level = 1

@@ -1,0 +1,22 @@
+{
+  "engine": {
+    "official_release": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
+    "binary_tag": "b12774",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-win-cpu-x64.zip",
+    "size": 25288075,
+    "sha256": "44b70b20f3374eec3d16a002beceefef33cc3565678caeb3eea5f6cacba61836",
+    "executable": ".\\validation\\runtime\\llama-b12774\\llama-server.exe",
+    "official_asset_digest": "sha256:44b70b20f3374eec3d16a002beceefef33cc3565678caeb3eea5f6cacba61836",
+    "official_digest_verified": true
+  },
+  "model": {
+    "repository": "ggml-org/models",
+    "revision": "499bc8821c6b12b4e53c5bffcb21ec206f212d81",
+    "official_url": "https://huggingface.co/ggml-org/models/resolve/499bc8821c6b12b4e53c5bffcb21ec206f212d81/tinyllamas/stories260K.gguf",
+    "download_url": "https://hf-mirror.com/ggml-org/models/resolve/main/tinyllamas/stories260K.gguf",
+    "note": "Official HF host unreachable; downloaded via mirror and verified against mirrored repository LFS SHA256.",
+    "size": 1185376,
+    "sha256": "270cba1bd5109f42d03350f60406024560464db173c0e387d91f0426d3bd256d",
+    "path": ".\\validation\\runtime\\stories260K.gguf"
+  }
+}

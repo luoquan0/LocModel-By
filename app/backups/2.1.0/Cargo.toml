@@ -1,0 +1,13 @@
+[package]
+name = "locmodel"
+version = "2.1.0"
+edition = "2021"
+description = "Similar local LLM (GGUF) model loader - clean-room rebuild"
+
+[dependencies]
+eframe = "=0.29.1"
+png = "=0.17.13"
+egui = "=0.29.1"
+
+[profile.dev]
+opt-level = 1

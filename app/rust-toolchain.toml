@@ -1,0 +1,6 @@
+[toolchain]
+# Build with the GNU toolchain instead of the MSVC one.
+# The MSVC toolchain needs Microsoft's C++ build tools (link.exe), which are not
+# installed on this machine, so every crate with a build script failed to link.
+# The GNU toolchain links with the mingw-w64 gcc/ld that are already installed.
+channel = "stable-x86_64-pc-windows-gnu"
